@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf2">
+  <meta name="description" content="Homy brings the best of Lagos's food scene straight to your door, from Lekki to Ikeja, Yaba, Surulere and Victoria Island.">
+  <title>Homy — Good food, right at home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#20251f; --muted:#73786f; --green:#276b45; --lime:#d9f26b; --cream:#fffaf2; --line:#eee9df; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); background:var(--cream); font-family:'DM Sans',sans-serif; }
+    a { color:inherit; text-decoration:none; }
+    .wrap { width:min(1120px, calc(100% - 48px)); margin:auto; }
+    .topbar { padding:22px 0; }
+    .nav { display:flex; align-items:center; justify-content:space-between; }
+    .brand { display:flex; align-items:center; gap:10px; font-family:Manrope,sans-serif; font-size:25px; font-weight:800; letter-spacing:-1.2px; }
+    .brand-mark { display:grid; place-items:center; width:36px; height:36px; border-radius:12px; color:white; background:var(--green); font-size:19px; }
+    .nav-links { display:flex; align-items:center; gap:34px; color:#53584f; font-size:14px; font-weight:600; }
+    .nav-links a:hover { color:var(--green); }
+    .nav-cta, .button { display:inline-flex; justify-content:center; align-items:center; gap:10px; border-radius:999px; background:var(--green); color:#fff; font-weight:700; transition:transform .2s, background .2s; }
+    .nav-cta { padding:12px 20px; font-size:14px; }
+    .nav-cta:hover,.button:hover { background:#1d5938; transform:translateY(-2px); }
+    .hero { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:36px; padding:54px 0 82px; }
+    .eyebrow { display:inline-flex; align-items:center; gap:8px; padding:8px 13px; border:1px solid #e7e4d9; border-radius:99px; color:var(--green); background:#fffdf8; font-size:12px; font-weight:700; letter-spacing:.04em; }
+    .dot { width:7px; height:7px; border-radius:50%; background:#f5a24e; box-shadow:0 0 0 4px #fff0df; }
+    h1,h2,h3,p { margin-top:0; }
+    h1 { max-width:560px; margin:22px 0 18px; font-family:Manrope,sans-serif; font-size:clamp(46px,6vw,72px); line-height:1.04; letter-spacing:-4px; }
+    h1 span { color:var(--green); }
+    .hero-copy { max-width:455px; margin-bottom:27px; color:var(--muted); font-size:17px; line-height:1.75; }
+    .hero-actions { display:flex; align-items:center; gap:18px; }
+    .button { padding:15px 22px; font-size:14px; }
+    .button.whatsapp { background:#25d366; color:#fff; }
+    .button.whatsapp:hover { background:#1eae54; }
+    .text-link { font-size:14px; font-weight:700; color:var(--green); }
+    .text-link span { margin-left:5px; }
+    .delivery-note { display:flex; align-items:center; gap:10px; margin-top:28px; color:#777b72; font-size:12px; }
+    .avatars { display:flex; padding-left:5px; }
+    .avatar { display:grid; place-items:center; width:27px; height:27px; margin-left:-5px; border:2px solid var(--cream); border-radius:50%; background:#f1c7a5; font-size:12px; }
+    .avatar:nth-child(2){background:#d5ad8a}.avatar:nth-child(3){background:#b9cfaa}
+    .hero-art { position:relative; min-height:440px; display:grid; place-items:center; }
+    .hero-art:before { position:absolute; content:''; width:76%; aspect-ratio:1; border-radius:50%; background:#f3eddb; }
+    .hero-photo { position:relative; z-index:1; width:min(100%,480px); aspect-ratio:1.05; object-fit:cover; border-radius:48% 48% 42% 42%; box-shadow:0 26px 65px #53431f24; }
+    .float-card { position:absolute; z-index:2; display:flex; align-items:center; gap:11px; padding:13px 15px; border:1px solid #f2eee5; border-radius:16px; background:#fff; box-shadow:0 12px 34px #47391718; }
+    .float-card.top { top:52px; right:0; }.float-card.bottom { bottom:50px; left:-10px; }
+    .float-icon { display:grid; place-items:center; width:39px; height:39px; border-radius:12px; background:#f1f6e8; font-size:19px; }
+    .float-card strong { display:block; font-size:13px; }.float-card small { color:var(--muted); font-size:11px; }
+    .section { padding:70px 0 82px; background:#fff; }
+    .section-head { display:flex; justify-content:space-between; align-items:end; margin-bottom:30px; }
+    .section-kicker { margin-bottom:9px; color:var(--green); font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; }
+    h2 { margin-bottom:0; font-family:Manrope,sans-serif; font-size:clamp(30px,4vw,42px); line-height:1.15; letter-spacing:-1.8px; }
+    .section-head p { margin:0 0 4px; color:var(--muted); font-size:14px; }
+    .dishes { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .dish { overflow:hidden; border:1px solid var(--line); border-radius:18px; background:#fff; transition:transform .2s, box-shadow .2s; }
+    .dish:hover { transform:translateY(-5px); box-shadow:0 16px 35px #26351e12; }
+    .dish img { display:block; width:100%; aspect-ratio:1.15; object-fit:cover; background:#eee; }
+    .dish-info { padding:15px 15px 17px; }
+    .dish-line { display:flex; justify-content:space-between; align-items:start; gap:8px; }
+    .dish h3 { margin:0; font-family:Manrope,sans-serif; font-size:15px; letter-spacing:-.3px; }
+    .price { white-space:nowrap; color:var(--green); font-weight:700; font-size:14px; }
+    .dish-meta { display:flex; justify-content:space-between; margin-top:10px; color:var(--muted); font-size:11px; }
+    .rating { color:#b77722; font-weight:700; }
+    .footer { padding:32px 0; background:#1d3828; color:#fff; }
+    .footer-inner { display:flex; justify-content:space-between; align-items:center; gap:22px; }
+    .footer .brand { font-size:22px; }.footer .brand-mark { color:var(--green); background:var(--lime); }
+    .footer p { margin:0; color:#c6d0c8; font-size:12px; }
+    .footer-links { display:flex; gap:22px; color:#d6dfd8; font-size:12px; }
+    @media(max-width:800px) { .hero { gap:14px; padding-top:35px; }.hero-art { min-height:360px; }.float-card.top { right:-5px; }.dishes { grid-template-columns:repeat(2,1fr); } }
+    @media(max-width:600px) { .wrap { width:min(100% - 36px,480px); }.topbar { padding:17px 0; }.nav-links { gap:12px; }.nav-links a:not(.nav-cta) { display:none; }.nav-cta { padding:10px 15px; }.hero { grid-template-columns:1fr; padding:42px 0 54px; }.hero-art { min-height:320px; }.hero-photo { width:min(84%,360px); }.float-card.top { top:25px; right:2%; }.float-card.bottom { bottom:22px; left:0; }.section { padding:56px 0 62px; }.section-head { align-items:start; flex-direction:column; gap:12px; }.dishes { gap:12px; }.dish-info { padding:12px; }.dish h3 { font-size:13px; }.price { font-size:12px; }.footer-inner { align-items:flex-start; flex-direction:column; }.footer-links { flex-wrap:wrap; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Homy home"><span class="brand-mark">h</span>homy</a>
+      <div class="nav-links"><a href="#dishes">Explore food</a><a href="#about">How it works</a><a class="nav-cta" href="https://wa.me/2348000000000">Order now <span>↗</span></a></div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero wrap" id="home">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="dot"></span> MADE FOR LAGOS</div>
+        <h1>Lagos Eats,<br><span>Delivered Fast.</span></h1>
+        <p class="hero-copy">Your favourite meals from the best kitchens across Lagos, delivered fresh to your door. From Lekki and Victoria Island to Ikeja, Yaba and Surulere, good food is just a message away.</p>
+        <div class="hero-actions"><a class="button whatsapp" href="https://wa.me/2348000000000">Order on WhatsApp <span>→</span></a><a class="text-link" href="#dishes">See what's cooking <span>↓</span></a></div>
+        <div class="delivery-note"><div class="avatars"><span class="avatar">😊</span><span class="avatar">🙂</span><span class="avatar">😋</span></div><span>Loved by food people across Lagos</span></div>
+      </div>
+      <div class="hero-art" aria-label="A delicious meal ready to enjoy">
+        <img class="hero-photo" src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85" alt="Fresh, colourful meal with vegetables and rice">
+        <div class="float-card top"><span class="float-icon">🚲</span><span><strong>At your door</strong><small>Fast local delivery</small></span></div>
+        <div class="float-card bottom"><span class="float-icon">⭐</span><span><strong>Made with love</strong><small>From Lagos's best kitchens</small></span></div>
+      </div>
+    </section>
+    <section class="section" id="dishes">
+      <div class="wrap">
+        <div class="section-head"><div><div class="section-kicker">A little something for everyone</div><h2>Lagos favourites</h2></div><p>Six local favourites, ready when you are.</p></div>
+        <div class="dishes">
+          <article class="dish"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=700&q=80" alt="A plate of Nigerian jollof rice"><div class="dish-info"><div class="dish-line"><h3>Smoky Jollof Rice</h3><span class="price">₦8,500</span></div><div class="dish-meta"><span>🍚 Lagos classic</span><span class="rating">★ 4.9</span></div></div></article>
+          <article class="dish"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80" alt="Juicy grilled chicken with vegetables"><div class="dish-info"><div class="dish-line"><h3>Grilled Chicken</h3><span class="price">₦12,000</span></div><div class="dish-meta"><span>🔥 Flame grilled</span><span class="rating">★ 4.9</span></div></div></article>
+          <article class="dish"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=700&q=80" alt="Rich Nigerian chicken curry"><div class="dish-info"><div class="dish-line"><h3>Naija Chicken Curry</h3><span class="price">₦9,500</span></div><div class="dish-meta"><span>🍛 Comfort food</span><span class="rating">★ 4.9</span></div></div></article>
+          <article class="dish"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80" alt="Freshly baked pizza with toppings"><div class="dish-info"><div class="dish-line"><h3>Garden Party Pizza</h3><span class="price">₦10,000</span></div><div class="dish-meta"><span>🍕 Italian</span><span class="rating">★ 4.8</span></div></div></article>
+          <article class="dish"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80" alt="Grilled suya meat and vegetables"><div class="dish-info"><div class="dish-line"><h3>Suya Street Bowl</h3><span class="price">₦7,500</span></div><div class="dish-meta"><span>🌶️ Local favourite</span><span class="rating">★ 4.9</span></div></div></article>
+          <article class="dish"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80" alt="Colourful fresh salad bowl"><div class="dish-info"><div class="dish-line"><h3>Green Goodness Bowl</h3><span class="price">₦6,500</span></div><div class="dish-meta"><span>🥑 Fresh & feel-good</span><span class="rating">★ 4.7</span></div></div></article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer" id="about"><div class="wrap footer-inner"><a class="brand" href="#home"><span class="brand-mark">h</span>homy</a><p>Good food has a way of bringing us home. © 2025 Homy</p><div class="footer-links"><a href="#dishes">Explore menu</a><a href="mailto:hello@homy.ng">Get in touch</a><a href="#home">Back to top ↑</a></div></div></footer>
+</body>
+</html>
