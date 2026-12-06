@@ -1,4 +1,4 @@
-# Homy — Food Delivery App Landing Page for Lagos, Nigeria
+# LagosEats — Food Delivery App Landing Page for Lagos, Nigeria
 
 Homy is a landing page concept for ordering food across Lagos, Nigeria. It highlights delivery to Lekki, Ikeja, Yaba, Surulere, and Victoria Island, with a six-dish menu, prices in Nigerian naira (₦), and links to place an order on WhatsApp.
 
