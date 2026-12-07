@@ -116,7 +116,7 @@
         <div class="eyebrow"><span class="dot"></span> MADE FOR LAGOS</div>
         <h1>Lagos Eats,<br><span>Delivered Fast.</span></h1>
         <p class="hero-copy">Your favourite meals from the best kitchens across Lagos, delivered fresh to your door. From Lekki and Victoria Island to Ikeja, Yaba and Surulere, good food is just a message away.</p>
-        <div class="hero-actions"><a class="button whatsapp" href="https://wa.me/2348000000000">Order on WhatsApp <span>→</span></a><a class="text-link" href="#dishes">See what's cooking <span>↓</span></a></div>
+        <div class="hero-actions"><a class="button whatsapp" href="https://wa.me/2348140372637">Order on WhatsApp <span>→</span></a><a class="text-link" href="#dishes">See what's cooking <span>↓</span></a></div>
         <div class="delivery-note"><div class="avatars"><span class="avatar">😊</span><span class="avatar">🙂</span><span class="avatar">😋</span></div><span>Loved by food people across Lagos</span></div>
       </div>
       <div class="hero-art" aria-label="A delicious meal ready to enjoy">
@@ -206,7 +206,7 @@
         const delivery = areas[areaSelect.value]; const total = subtotal + delivery;
         const lines = cart.map(item => `• ${dishes[item.id].dataset.title} x${item.qty} — ${money(Number(dishes[item.id].dataset.price) * item.qty)}`);
         const message = [`Hello LagosEats! I'd like to place an order:`, '', ...lines, '', `Subtotal: ${money(subtotal)}`, `Delivery (${areaSelect.value}): ${money(delivery)}`, `Total: ${money(total)}`, '', `Name: ${form.get('name')}`, `Phone: ${form.get('phone')}`, `Address: ${form.get('address')}`].join('\n');
-        window.open(`https://wa.me/2348000000000?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
+        window.open(`https://wa.me/2348140372637?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
       });
       render();
     })();
