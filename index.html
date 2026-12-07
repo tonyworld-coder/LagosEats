@@ -144,7 +144,7 @@
       </div>
     </section>
   </main>
-    <footer class="footer" id="about"><div class="wrap footer-inner"><a class="brand" href="#home"><span class="brand-mark">h</span>homy</a><p>Good food has a way of bringing us home. © 2025 Homy</p><div class="footer-links"><a href="#dishes">Explore menu</a><a href="mailto:hello@homy.ng">Get in touch</a><a href="#home">Back to top ↑</a></div></div></footer>
+    <footer class="footer" id="about"><div class="wrap footer-inner"><a class="brand" href="#home"><span class="brand-mark">h</span>homy</a><p>Good food has a way of bringing us home. © <span id="year"></span> Homy</p><div class="footer-links"><a href="#dishes">Explore menu</a><a href="mailto:hello@homy.ng">Get in touch</a><a href="#home">Back to top ↑</a></div></div></footer>
   <div class="cart-overlay" id="cart-overlay" aria-hidden="true"><aside class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title"><div class="drawer-head"><h2 id="cart-title">Your cart</h2><button class="close-cart" id="close-cart" type="button" aria-label="Close cart">×</button></div><div class="cart-items" id="cart-items"></div><div class="cart-summary"><div class="summary-row"><span>Subtotal</span><strong id="cart-subtotal">₦0</strong></div><div class="summary-row"><span>Delivery</span><strong id="delivery-display">₦1,000</strong></div><div class="summary-row total"><span>Total</span><strong id="cart-total">₦1,000</strong></div></div><form class="order-fields" id="order-form"><label>Name<input name="name" autocomplete="name" required placeholder="Your name"></label><label>Phone<input name="phone" type="tel" autocomplete="tel" required placeholder="080..." pattern="[+0-9() -]{7,20}"></label><label>Delivery area<select id="area-select" name="area"><option value="Lekki">Lekki — ₦1,500 · 35 mins</option><option value="Ikeja">Ikeja — ₦1,000 · 25 mins</option><option value="Yaba">Yaba — ₦1,200 · 30 mins</option><option value="Surulere">Surulere — ₦1,300 · 35 mins</option><option value="Victoria Island">Victoria Island — ₦2,000 · 40 mins</option><option value="Ajah">Ajah — ₦2,500 · 45 mins</option></select></label><label>Delivery address<input name="address" autocomplete="street-address" required placeholder="House number, street, area"></label><button class="drawer-order" type="submit">Order on WhatsApp</button></form></aside></div>
   <script>
     (() => {
@@ -211,5 +211,6 @@
       render();
     })();
   </script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
